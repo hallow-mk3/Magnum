@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Model checkpoints, sharded weights & compressed datasets
+checkpoints/
+*.lb2
+*.mdata
+
+# Logs & temporary files
+*.log
+*.tmp
