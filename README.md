@@ -1,4 +1,4 @@
-# Magnum-1T: 1-Trillion-Parameter Model Trained & Stored via Samsung LittleBit-2
+# Magnum: 1-Trillion-Parameter Model Trained & Stored via Samsung LittleBit-2
 
 **Magnum-1T** is a PyTorch research and systems implementation combining **Samsung Research's LittleBit-2** sub-1-bit compression (*ICML 2026*) with **EWS-RQAT (Elastic Working-Set Rotated Quantization-Aware Training)** and **Layer-Streamed Checkpointing** to build, store, train, and run inference on a **1.032-Trillion-parameter** Sparse MoE Transformer directly on a single consumer laptop.
 
